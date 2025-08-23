@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/hw7-js-handlebars-vite/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+    <script type="module" crossorigin src="/hw7-js-handlebars-vite/assets/index-BJFC445b.js"></script>
+    <link rel="stylesheet" crossorigin href="/hw7-js-handlebars-vite/assets/index-CrYBktwj.css">
+  </head>
+<body>
+  <div id="products-container"></div>
+
+  <script id="product-template" type="text/x-handlebars-template">
+    {{#each products}}
+      <div class="card">
+        <h2>{{name}}</h2>
+        <p>{{description}}</p>
+        <span>Price: ${{price}}</span>
+      </div>
+    {{/each}}
+  </script>
+
+</body>
+
+</html>
